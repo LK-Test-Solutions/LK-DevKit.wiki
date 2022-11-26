@@ -1,0 +1,1 @@
+Implement main class of new application
