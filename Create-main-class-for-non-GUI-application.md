@@ -1,3 +1,15 @@
+# Introduction
+Following the implementation steps below, you can implement a main class which can be launched with: 
+* command line arguments, 
+* settings that are defined in settings files,
+* predefined default settings,
+* or a mix of all above
+
+
+# Prerequisites
+* A dispatcher class needs to exist with declarations of type DispatchComponent for all properties that are useful to define the runtime configuration of the application.
+* A dispatcher class needs to exist with declarations of type DispatchComponent for all settings that can be stored in a settings file. These settings stay available also when the application is not running.
+
 # Implementation steps
 1. Create a new class that extends the class org.opentdk.api.application.BaseApplication
 2. Implement a main method which creates a new instance of the application class
