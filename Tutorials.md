@@ -1,3 +1,4 @@
 [Wiki Home](Home)
 
-Implement main class of new application
+# Implement Java applications
+[Create a main class](Wiki)
