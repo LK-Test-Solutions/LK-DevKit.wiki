@@ -18,7 +18,7 @@ For more information about this concept see ...
 3. Implement a constructor with an args argument
 4. Call the methods `parseArgs` and `initRuntimeSettings` to initialize the settings, used at runtime of the application
 
-# Code sample
+# Code template
 ```
     import org.opentdk.api.application.BaseApplication;
     public class Application extends BaseApplication {
@@ -38,4 +38,7 @@ For more information about this concept see ...
 	}
     }
 ```
+
+# Usage samples
+
 
