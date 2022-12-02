@@ -4,6 +4,7 @@ Following the implementation steps below, you will be able to create a main clas
 * settings that are defined in settings files,
 * predefined default settings,
 * or a combination of all above
+
 This allows to initialize the application at startup with all relevant data, by just calling two methods within the constructor of the main class. All arguments and settings will automatically be assigned to runtime storage objects and their values can be accessed at runtime by simple getter and setter methods from all classes and methods.
 For more information about this concept see ...
 
